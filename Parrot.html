@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="parrot.css">
+    <title>Parrot Care Guide</title>
+    <style>
+       .header1 {
+            background-color: #ffffff;
+            color: rgb(0, 0, 0);
+            padding: 20px;
+            text-align: left;
+            height: 70px;
+            display: flex;
+        }
+        .navbar {
+            overflow: hidden;
+            background-color:rgb(119, 198, 247);
+            font-family: Arial, Helvetica, sans-serif;
+            
+        }
+ 
+        .navbar a {
+            float: left;
+            font-size: 16px;
+            color: white;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+            
+        }
+ 
+        .dropdown {
+            float: left;
+            overflow: hidden;
+        }
+ 
+        .dropdown .dropbtn {
+            font-size: 16px;    
+            border: none;
+            outline: none;
+            color: white;
+            padding: 14px 16px;
+            background-color: inherit;
+            font-family: inherit;
+            margin: 0;
+           
+        }
+ 
+        .navbar a:hover, .dropdown:hover .dropbtn {
+            background-color: rgb(237, 122, 112);
+        }
+ 
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #f9f9f9;
+            min-width: 160px;
+            box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+            z-index: 1;
+            
+        }
+ 
+        .dropdown-content a {
+            float: none;
+            color: black;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+            text-align: left;
+            
+        }
+ 
+        .dropdown-content a:hover {
+            background-color: #ddd;
+        }
+ 
+        .dropdown:hover .dropdown-content {
+            display: block;
+          
+        }
+        .logo {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            font-family: 'Playfair Display', serif;
+            font-weight: 1000;
+            font-size: 1.8rem;
+            color: #000;
+        }
+
+        .brand-accent {
+            color: #0ba1e1;
+        }
+    </style>
+</head>
+<body>
+    <div class="header1">
+        <img1 src="logo1.png" width="80px" hight="60px" >
+        <a href="home.html" class="logo">
+            <span class="brand-accent"> Animal Care <span></a>
+    </div>
+    <div class="header2">
+        
+        <div class="navbar">
+            <a href="home1.html">Home</a>
+            <a href="contact  us.html">Contact us</a>
+            <a href="about us.html">About us</a>
+            <div class="dropdown">
+              <button class="dropbtn">Animal Care
+                <i class="fa fa-caret-down"></i>
+              </button>
+              <div class="dropdown-content">
+                <a href="animal_care.html">Animal Care</a>
+                <a href="dog.html">Dog</a>
+                <a href="cat.html">Cat</a>
+                <a href="Parrot.html">Parrot</a>
+                <a href="hamster.html">Hamster</a>
+                <a href="rabbit.html">Rabbit</a>
+                <a href="fish4.html">Fish</a>
+              </div>
+        </div>
+
+    </div>
+    <br>
+   <header>
+        <h1>Parrot Care Guide</h1>
+        <p class="subtitle">Learn about these intelligent and colorful birds</p>
+    </header>
+   
+    <nav>
+        <ul>
+            <li><a href="#introduction">Introduction</a></li>
+            <li><a href="#types">Parrot Types</a></li>
+            <li><a href="#diet">Proper Diet</a></li>
+            <li><a href="#care">Daily Care</a></li>
+            <li><a href="#toys">Toys & Fun</a></li>
+        </ul>
+    </nav>
+   
+    <div class="content">
+        <h2 id="introduction">What are Parrots?</h2>
+        <p>Parrots are intelligent birds known for their bright colors and ability to mimic human speech. They are social creatures that can live for decades with proper care.</p>
+       
+        <div class="info-box">
+            <h3>Quick Facts</h3>
+            <ul>
+                <li>Parrots are among the most intelligent bird species</li>
+                <li>Some parrots can live 50-80 years</li>
+                <li>There are over 350 species of parrots</li>
+                <li>Parrots have zygodactyl feet (two toes forward, two backward)</li>
+                <li>They can learn hundreds of words and sounds</li>
+            </ul>
+        </div>
+       
+        <img src="parrot.png" width="400">
+       
+        <h2 id="types">Types of Parrots</h2>
+        <p>Common pet parrots include:</p>
+       
+        <div class="parrot-types">
+            <div class="type-grid">
+                <div class="type-item">
+                    <strong>Budgerigars</strong>
+                    <p>Small, friendly, good for beginners</p>
+                </div>
+                <div class="type-item">
+                    <strong>Cockatiels</strong>
+                    <p>Gentle, whistlers, easy to tame</p>
+                </div>
+                <div class="type-item">
+                    <strong>African Greys</strong>
+                    <p>Very intelligent, best talkers</p>
+                </div>
+                <div class="type-item">
+                    <strong>Macaws</strong>
+                    <p>Large, colorful, need lots of space</p>
+                </div>
+                <div class="type-item">
+                    <strong>Cockatoos</strong>
+                    <p>Affectionate, need lots of attention</p>
+                </div>
+                <div class="type-item">
+                    <strong>Lovebirds</strong>
+                    <p>Small, active, colorful pairs</p>
+                </div>
+            </div>
+        </div>
+       
+        <div class="info-box">
+            <h3>Choosing a Parrot</h3>
+            <p>Consider these factors when choosing a parrot:</p>
+            <ul>
+                <li>Size of your home and available space</li>
+                <li>Time you can spend with the bird daily</li>
+                <li>Noise level you can tolerate</li>
+                <li>Budget for food, toys, and vet care</li>
+                <li>Your experience with birds</li>
+                <li>The parrot's lifespan commitment</li>
+            </ul>
+        </div>
+       
+        <img src="parrot1.png" alt="Parrot on perch" class="small-img">
+       
+        <h2 id="diet">Proper Parrot Diet</h2>
+        <div class="diet-section">
+            <p>A healthy parrot diet should include:</p>
+            <ul>
+                <li><strong>High-quality pellets</strong> - 60-70% of diet</li>
+                <li><strong>Fresh vegetables</strong> - broccoli, carrots, peppers</li>
+                <li><strong>Fresh fruits</strong> - apples, berries, melons</li>
+                <li><strong>Nuts and seeds</strong> - in moderation as treats</li>
+                <li><strong>Cooked grains</strong> - rice, pasta, quinoa</li>
+                <li><strong>Clean water</strong> - changed twice daily</li>
+            </ul>
+            <p>Avoid: chocolate, avocado, caffeine, alcohol, salty foods</p>
+        </div>
+       
+        <h2 id="care">Daily Care and Training</h2>
+        <div class="info-box">
+            <h3>Basic Care Needs</h3>
+            <ol>
+                <li>Clean food and water dishes daily</li>
+                <li>Spot clean cage every day</li>
+                <li>Full cage cleaning once a week</li>
+                <li>2-4 hours of out-of-cage time daily</li>
+                <li>Social interaction and attention</li>
+                <li>Regular nail and wing trimming</li>
+                <li>Annual vet check-ups</li>
+            </ol>
+        </div>
+       
+        <div class="training-tips">
+            <h3>Training Tips</h3>
+            <ul>
+                <li>Use positive reinforcement with treats</li>
+                <li>Keep training sessions short (5-15 minutes)</li>
+                <li>Train at the same time each day</li>
+                <li>Be patient and consistent</li>
+                <li>Teach step-up command first</li>
+                <li>Never punish your parrot</li>
+            </ul>
+        </div>
+       
+        <h2 id="toys">Toys and Enrichment</h2>
+        <p>Parrots need mental stimulation to stay happy:</p>
+        <ul>
+            <li>Foraging toys that hide treats</li>
+            <li>Chew toys made of safe wood</li>
+            <li>Puzzle toys that challenge their mind</li>
+            <li>Swings and ladders for exercise</li>
+            <li>Mirrors and bells for entertainment</li>
+            <li>Rotate toys weekly to prevent boredom</li>
+        </ul>
+       
+        <img src="parrot3.png" alt="Parrot with toys" class="small-img">
+        <img src="parrot4.png" alt="Blue parrot" class="small-img">
+       
+    </div>
+   
+  
+    <footer class="footer">
+  <div class="footer-container">
+    <div class="footer-section">
+      <h3>Animal Care</h3>
+      <p>Our website is your trusted guide to caring for animals, offering simple and reliable information for every pet owner.</p>
+    </div>
+
+    <div class="footer-section" id="Contact">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about us.html">About us</a></li>
+        <li><a href="contact  us.html">Contact us</a></li>
+        <li><a href="animal_care.html">Animal Care</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h3>Reference</h3>
+      <li><a href="https://wildlifeaid.org.uk/wildlife-and-pets/?gad_source=1&gad_campaignid=23100753564&gbraid=0AAAAADx5qIsToYXjuHr4IOraSyW9dvxj2&gclid=CjwKCAiAz_DIBhBJEiwAVH2XwKdeiBYuHcUUMVCVyieiaDnctKmDPNxcfkVM4Qva6meEXrTdFvBAuhoCyLwQAvD_BwE">Wild Life Aid Foundation</a></li>
+      <li><a href="https://www.aphis.usda.gov/animal-care">Animal and Plant Health Inspection Service</a></li>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Animal Care • All Rights Reserved</p>
+  </div>
+</footer>
+</body>
+</html>
